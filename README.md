@@ -1,28 +1,27 @@
-## Merhaba 👋
+## Hi, I'm Oğuz 👋
 
-Yönetim sistemleri ve yazılımın kesiştiği noktada çalışıyorum. 2013'ten bu yana ISO yönetim sistemlerinde baş denetçi, eğitmen ve danışmanım. Bu sahada gördüğüm ihtiyaçlar için web uygulamaları, WordPress eklentileri ve otomasyon araçları geliştiriyorum.
+I work where **management systems meet software**. Since 2013 I have worked as a lead auditor, trainer and consultant for ISO management systems. I build web applications, WordPress plugins, trading tools and small AI systems for the problems I see in the field.
 
-*I work where management systems meet software. Since 2013 I have been a lead auditor, trainer and consultant for ISO management systems, and I build web apps, WordPress plugins and automation tools for the needs I see in the field.*
+### What I work with
 
-### Neler yapıyorum · What I do
+- **Management systems:** ISO 9001, ISO 14001, ISO 22000, ISO 45001, ISO/IEC 27001
+- **Web:** PHP, MySQL, WordPress plugin and theme development, HTML/CSS/JavaScript, PWAs, browser extensions
+- **AI and Python:** neural networks with PyTorch and NumPy, LightGBM, data pipelines, prompt engineering, Claude Skills, API integrations
+- **Trading tools:** Pine Script v6 indicators and MQL5 Expert Advisors
 
-- **Yönetim sistemleri · Management systems:** ISO 9001, ISO 14001, ISO 22000, ISO 45001, ISO/IEC 27001
-- **Web:** PHP, MySQL, WordPress tema ve eklenti geliştirme, HTML/CSS/JavaScript, PWA, tarayıcı eklentileri
-- **Python:** betikler, veri işleme, masaüstü araçları · scripting, data processing, desktop tools
-- **Yapay zekâ ve otomasyon · AI & automation:** LLM destekli uygulamalar, istem mühendisliği, API entegrasyonları
-- **Piyasa analizi · Trading tools:** MQL5 ve Pine Script ile teknik analiz göstergeleri
+### Featured projects
 
-### Öne çıkan projeler · Featured projects
-
-<!-- Repolar yayınlandıkça buraya eklenecek. Örnek satır:
-| [proje-adi](https://github.com/KULLANICI/proje-adi) | Kısa açıklama · Short description | Teknolojiler |
--->
-
-| Proje · Project | Açıklama · Description | Teknoloji · Stack |
+| Project | Description | Stack |
 |---|---|---|
-| *Yakında · Coming soon* | | |
+| [bekci](https://github.com/oguz-ozturk9241/bekci) | Privacy-first local security assistant that learns a PC's normal state, plus a malware classifier trained on EMBER 2018 | Python, PyTorch, LightGBM, LIEF |
+| [secici](https://github.com/oguz-ozturk9241/secici) | Neural network that learns your product-ranking taste, fed by a Chrome extension | Python, NumPy, ONNX, Chrome MV3 |
+| [wordpress-plugins](https://github.com/oguz-ozturk9241/wordpress-plugins) | Keyword density, privacy-friendly landing page tracking, per-page schema | PHP, JavaScript |
+| [tradingview-pine-indicators](https://github.com/oguz-ozturk9241/tradingview-pine-indicators) | 19 indicators built on Heikin Ashi, Kagi, Renko, Darvas, Gann, Fibonacci and pivots | Pine Script v6 |
+| [mql5-expert-advisors](https://github.com/oguz-ozturk9241/mql5-expert-advisors) | Rule-based Expert Advisors for MetaTrader 5 | MQL5 |
+| [claude-skills](https://github.com/oguz-ozturk9241/claude-skills) | Agent Skill that writes SEO-optimized Turkish articles | Claude Agent Skills |
+| [mini-virus-avcisi](https://github.com/oguz-ozturk9241/mini-virus-avcisi) | Neural networks from first principles, standard library only | Python |
 
-### İletişim · Contact
+### Contact
 
 - Web: [nuvarank.com](https://nuvarank.com)
-- E-posta · Email: [info@nuvarank.com](mailto:info@nuvarank.com)
+- Email: [info@nuvarank.com](mailto:info@nuvarank.com)
