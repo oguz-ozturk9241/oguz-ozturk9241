@@ -15,7 +15,8 @@ I work where **management systems meet software**. Since 2013 I have worked as a
 |---|---|---|
 | [bekci](https://github.com/oguz-ozturk9241/bekci) | Privacy-first local security assistant that learns a PC's normal state, plus a malware classifier trained on EMBER 2018 | Python, PyTorch, LightGBM, LIEF |
 | [secici](https://github.com/oguz-ozturk9241/secici) | Neural network that learns your product-ranking taste, fed by a Chrome extension | Python, NumPy, ONNX, Chrome MV3 |
-| [wordpress-plugins](https://github.com/oguz-ozturk9241/wordpress-plugins) | Keyword density, privacy-friendly landing page tracking, per-page schema | PHP, JavaScript |
+| [keyword-density-analyzer](https://github.com/oguz-ozturk9241/keyword-density-analyzer) | WordPress plugin: live keyword density for English and Turkish content, with stemming | PHP, JavaScript |
+| [wordpress-plugins](https://github.com/oguz-ozturk9241/wordpress-plugins) | Privacy-friendly landing page tracking and per-page schema | PHP, JavaScript |
 | [tradingview-pine-indicators](https://github.com/oguz-ozturk9241/tradingview-pine-indicators) | 19 indicators built on Heikin Ashi, Kagi, Renko, Darvas, Gann, Fibonacci and pivots | Pine Script v6 |
 | [mql5-expert-advisors](https://github.com/oguz-ozturk9241/mql5-expert-advisors) | Rule-based Expert Advisors for MetaTrader 5 | MQL5 |
 | [claude-skills](https://github.com/oguz-ozturk9241/claude-skills) | Agent Skills: static HTML to WordPress theme conversion, and SEO-optimized Turkish articles | Claude Agent Skills |
